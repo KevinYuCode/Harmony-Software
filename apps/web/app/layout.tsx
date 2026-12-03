@@ -4,6 +4,7 @@ import "./globals.css";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Navbar } from "./components/navbar";
 import { Footer } from "./components/footer";
+import { HolidayDialog } from "./components/holiday-dialog";
 import { OrderListProvider } from "@/app/components/order-list/order-list-context";
 import { OrderListButton } from "@/app/components/order-list/order-list-button";
 import { cn } from "@/lib/utils";
@@ -202,6 +203,7 @@ export default function RootLayout({
               <Footer />
             </div>
             <OrderListButton />
+            <HolidayDialog />
           </OrderListProvider>
         </TooltipProvider>
       </body>
