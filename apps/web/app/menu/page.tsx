@@ -500,8 +500,8 @@ export default function MenuPage() {
               Ready to Order?
             </h2>
             <p className="font-[family-name:var(--font-body)] text-base text-white/70 max-w-[480px] leading-relaxed">
-              Call us for take out or free delivery on orders over $40 before tax
-              (town-limited area, cash only).
+              Call us for take out or delivery ($6 delivery fee, town-limited
+              area).
             </p>
             <p className="m-0 max-w-[520px] text-sm leading-relaxed text-white/80">
               Same special offers as on this page — full details, area limits, and buffet
