@@ -395,8 +395,7 @@ export default function Home() {
               Family-owned and operated, Harmony Restaurant has been a
               cornerstone of the Tillsonburg community since 1996, serving
               generations of families delicious Chinese food alongside beloved
-              Canadian comfort food. Our kitchen blends tradition with fresh,
-              local ingredients — every plate is made with care.
+              Canadian comfort food. Every plate is made fresh with care.
             </p>
             <p className="font-[family-name:var(--font-body)] text-base leading-[1.75] text-white/70">
               Three decades in, we&apos;re still the same family behind the
